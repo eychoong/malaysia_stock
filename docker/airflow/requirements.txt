@@ -1,0 +1,32 @@
+# Pipeline requirements installed in the Airflow Docker image
+# (Airflow itself is pre-installed in the base image)
+
+# Database
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+alembic>=1.13
+
+# Data fetching
+yfinance>=0.2.40
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+playwright>=1.44
+
+# PDF parsing
+pdfplumber>=0.10
+pymupdf>=1.24
+
+# Data processing
+pandas>=2.1
+numpy>=1.26
+
+# Utilities
+python-dotenv>=1.0
+pyyaml>=6.0
+tenacity>=8.3
+fake-useragent>=1.5
+httpx>=0.27
+
+# Logging
+structlog>=24.1

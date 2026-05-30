@@ -1,0 +1,142 @@
+# Malaysia Stock Pipeline — Curated Ticker List
+#
+# Format:
+#   symbol:  Bursa stock code with .KL suffix (for yfinance compatibility)
+#   name:    Company full name
+#   sector:  Bursa sector classification (used for Forward_PE_vs_Peers peer grouping)
+#   code:    4-digit Bursa stock code (used for KLSE Screener / Bursa portal URLs)
+#
+# Add/remove tickers here to control which companies the pipeline processes.
+# The pipeline processes tickers in this order.
+
+tickers:
+
+  # ── Finance ────────────────────────────────────────────────────────────────
+  - symbol: "1155.KL"
+    name: "Malayan Banking Berhad (Maybank)"
+    sector: "Finance"
+    code: "1155"
+
+  - symbol: "1295.KL"
+    name: "Public Bank Berhad"
+    sector: "Finance"
+    code: "1295"
+
+  - symbol: "1023.KL"
+    name: "CIMB Group Holdings Berhad"
+    sector: "Finance"
+    code: "1023"
+
+  - symbol: "5819.KL"
+    name: "Hong Leong Bank Berhad"
+    sector: "Finance"
+    code: "5819"
+
+  - symbol: "1082.KL"
+    name: "Hong Leong Financial Group Berhad"
+    sector: "Finance"
+    code: "1082"
+
+  # ── Utilities ──────────────────────────────────────────────────────────────
+  - symbol: "5347.KL"
+    name: "Tenaga Nasional Berhad"
+    sector: "Utilities"
+    code: "5347"
+
+  - symbol: "6947.KL"
+    name: "Petronas Gas Berhad"
+    sector: "Utilities"
+    code: "6947"
+
+  # ── Healthcare ─────────────────────────────────────────────────────────────
+  - symbol: "5168.KL"
+    name: "Hartalega Holdings Berhad"
+    sector: "Healthcare"
+    code: "5168"
+
+  - symbol: "7113.KL"
+    name: "IHH Healthcare Berhad"
+    sector: "Healthcare"
+    code: "7113"
+
+  - symbol: "0072.KL"
+    name: "Top Glove Corporation Berhad"
+    sector: "Healthcare"
+    code: "0072"
+
+  # ── Consumer Products ──────────────────────────────────────────────────────
+  - symbol: "4707.KL"
+    name: "Nestle (Malaysia) Berhad"
+    sector: "Consumer Products"
+    code: "4707"
+
+  - symbol: "2836.KL"
+    name: "Heineken Malaysia Berhad"
+    sector: "Consumer Products"
+    code: "2836"
+
+  # ── Plantations ────────────────────────────────────────────────────────────
+  - symbol: "2445.KL"
+    name: "IOI Corporation Berhad"
+    sector: "Plantations"
+    code: "2445"
+
+  - symbol: "5085.KL"
+    name: "Kuala Lumpur Kepong Berhad (KLK)"
+    sector: "Plantations"
+    code: "5085"
+
+  # ── Technology ─────────────────────────────────────────────────────────────
+  - symbol: "0138.KL"
+    name: "My EG Services Berhad"
+    sector: "Technology"
+    code: "0138"
+
+  - symbol: "0099.KL"
+    name: "Duopharma Biotech Berhad"
+    sector: "Technology"
+    code: "0099"
+
+  # ── Industrial Products ────────────────────────────────────────────────────
+  - symbol: "4863.KL"
+    name: "Telekom Malaysia Berhad"
+    sector: "Telecommunications"
+    code: "4863"
+
+  - symbol: "6888.KL"
+    name: "Axiata Group Berhad"
+    sector: "Telecommunications"
+    code: "6888"
+
+  # ── Leisure / Hotels ───────────────────────────────────────────────────────
+  - symbol: "4715.KL"
+    name: "Genting Berhad"
+    sector: "Leisure"
+    code: "4715"
+
+  - symbol: "4065.KL"
+    name: "Genting Malaysia Berhad"
+    sector: "Leisure"
+    code: "4065"
+
+  # ── Property ───────────────────────────────────────────────────────────────
+  - symbol: "1066.KL"
+    name: "RHB Bank Berhad"
+    sector: "Finance"
+    code: "1066"
+
+  - symbol: "5038.KL"
+    name: "Maxis Berhad"
+    sector: "Telecommunications"
+    code: "5038"
+
+  # ── Energy / Oil & Gas ─────────────────────────────────────────────────────
+  - symbol: "5183.KL"
+    name: "Petronas Chemicals Group Berhad"
+    sector: "Energy"
+    code: "5183"
+
+  - symbol: "5264.KL"
+    name: "Petronas Dagangan Berhad"
+    sector: "Energy"
+    code: "5264"
